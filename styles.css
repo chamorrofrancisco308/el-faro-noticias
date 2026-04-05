@@ -1,0 +1,147 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+background-color: lightgray;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+}
+header {
+    background-image: url('El_faro.png');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+nav{
+    background-color: #808080; 
+    padding: 10px;
+}
+nav ul{
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    display:flex;
+    justify-content: center;
+}
+nav ul li {
+    margin: 15px;
+}
+nav ul li a{
+    text-decoration:underline;
+    color: #000000a2;
+    font-weight:bolder;
+}
+
+table{
+    width: 100%;
+    border-collapse:collapse;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+}
+
+th,td{
+    border: 3px solid #616161;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: #808080;
+    text-decoration:underline;
+    color: #000000;
+    font-weight:bolder;
+}
+
+h1{
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; 
+    color: #000000;
+    margin-top: 30px;
+}
+h2::before,
+h2::after {
+    content: "";
+    flex: 1;
+    height: 10px; 
+    background-color: #464d5578;
+}
+main{
+    width:80%;
+    margin: auto;
+}
+iframe{
+    text-align: center;
+    margin: auto;
+}
+.contenedor_multi{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+iframe{
+    border-radius: 10px;
+}
+footer {
+    background-color: #111;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #aaa;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+}
+footer a:hover {
+    color: white;
+}
+.footer-contenido {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-contenido div {
+    max-width: 250px;
+}
+
+footer h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+.noticia {
+    line-height: 1.6;
+}
+section {
+    margin-bottom: 50px;
+}
+
+td a {
+    display: inline-block;
+    margin-top: 5px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.noticia {
+    transition: 0.3s;
+}
+
+.noticia:hover {
+    transform: scale(1.01);
+}
